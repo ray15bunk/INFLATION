@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-15T21:16:22+00:00",
+  "retrieved_at": "2026-11-17T00:28:47+00:00",
   "indices": {
     "120010": {
       "code": 120010,
@@ -13,7 +13,7 @@
       "base": "2024 ממוצע",
       "change_1m_pct": -0.1,
       "change_12m_pct": 1.1,
-      "retrieved_at": "2026-11-15T21:16:23+00:00",
+      "retrieved_at": "2026-11-17T00:28:48+00:00",
       "source": "https://api.cbs.gov.il/index/data/price?id=120010"
     },
     "200010": {
@@ -28,7 +28,7 @@
       "base": "2025 יולי",
       "change_1m_pct": 0.4,
       "change_12m_pct": 3.9,
-      "retrieved_at": "2026-11-15T21:16:23+00:00",
+      "retrieved_at": "2026-11-17T00:28:48+00:00",
       "source": "https://api.cbs.gov.il/index/data/price?id=200010"
     }
   }
